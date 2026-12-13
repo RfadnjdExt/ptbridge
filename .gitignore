@@ -1,1 +1,26 @@
+# ---- Rust / Cargo build output ----
 target/
+target-*/
+
+# ---- build artifacts & crash dumps ----
+bin/
+*.exe
+*.dll
+*.pdb
+*.dmp
+*.obj
+*.o
+
+# ---- Python caches ----
+__pycache__/
+*.pyc
+*.pyo
+
+# ---- generated / derived artifacts ----
+*.pkl
+*.dec
+exapp/
+
+# ---- OS / editor cruft ----
+.DS_Store
+Thumbs.db
