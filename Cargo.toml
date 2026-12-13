@@ -1,6 +1,6 @@
 [workspace]
 resolver = "2"
-members = ["ptmp", "ptmcp", "pt-patch"]
+members = ["ptmp", "ptmcp", "pt-patch-core", "pt-patch", "ptprobe"]
 
 [profile.release]
 lto = true

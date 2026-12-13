@@ -25,7 +25,17 @@ dependencies = [
 
 [[package]]
 name = "pt-patch"
-version = "1.0.0"
+version = "0.3.0"
+dependencies = [
+ "pt-patch-core",
+]
+
+[[package]]
+name = "pt-patch-core"
+version = "0.3.0"
+dependencies = [
+ "windows-sys",
+]
 
 [[package]]
 name = "ptmcp"
@@ -39,6 +49,13 @@ dependencies = [
 [[package]]
 name = "ptmp"
 version = "0.1.0"
+
+[[package]]
+name = "ptprobe"
+version = "0.1.0"
+dependencies = [
+ "ptmp",
+]
 
 [[package]]
 name = "quote"
